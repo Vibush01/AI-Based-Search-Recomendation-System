@@ -47,5 +47,5 @@ The UI updates to show only the relevant products.
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/Vibush01/AI-Based-Search-Recomendation-System.git](https://github.com/Vibush01/AI-Based-Search-Recomendation-System.git)
+git clone https://github.com/Vibush01/AI-Based-Search-Recomendation-System.git
 cd AI-Based-Search-Recomendation-System
